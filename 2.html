@@ -4,9 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>ChatGPT</title>
-  <link rel="apple-touch-icon" sizes="180x180" href="https://www.latinsud.com/pub/fakeGPT/chatgpt_files/apple-touch-icon.png">
-  <link rel="icon" type="image/png" sizes="32x32" href="https://www.latinsud.com/pub/fakeGPT/chatgpt_files/favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="https://www.latinsud.com/pub/fakeGPT/chatgpt_files/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="./chatgpt-apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="./chatgpt-favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="./chatgpt-favicon-16x16.png">
   <style>
     body {
       margin: 0;
@@ -159,7 +159,7 @@
 <body>
   <div class="sidebar">
     <div class="sidebar-header">
-      <img src="https://www.latinsud.com/pub/fakeGPT/chatgpt_files/favicon-32x32.png" alt="ChatGPT Logo" class="chatgpt-logo" />
+      <img src="./chatgpt-favicon-32x32.png" alt="ChatGPT Logo" class="chatgpt-logo" />
       ChatGPT
     </div>
     <button class="sidebar-button">+ New Chat</button>
@@ -169,7 +169,7 @@
   </div>
   <div class="main">
     <div class="chat-header">
-      <img src="https://www.latinsud.com/pub/fakeGPT/chatgpt_files/favicon-32x32.png" alt="ChatGPT Logo" class="chatgpt-logo" />
+      <img src="./chatgpt-favicon-32x32.png" alt="ChatGPT Logo" class="chatgpt-logo" />
       ChatGPT
     </div>
     <div id="chatWindow" class="chat-window"></div>
@@ -293,7 +293,7 @@ function sendMessage() {
   const avatarDiv = document.createElement('div');
   avatarDiv.classList.add('avatar');
   const img = document.createElement('img');
-  img.src = 'https://www.latinsud.com/pub/fakeGPT/chatgpt_files/favicon-32x32.png';
+  img.src = './chatgpt-favicon-32x32.png';
   img.alt = 'ChatGPT Logo';
   img.classList.add('chatgpt-logo');
   avatarDiv.appendChild(img);
@@ -343,7 +343,7 @@ function sendMessage() {
         avatarDiv.textContent = 'U';
       } else {
         const img = document.createElement('img');
-        img.src = 'https://www.latinsud.com/pub/fakeGPT/chatgpt_files/favicon-32x32.png';
+        img.src = './chatgpt-favicon-32x32.png';
         img.alt = 'ChatGPT Logo';
         img.classList.add('chatgpt-logo');
         avatarDiv.appendChild(img);
